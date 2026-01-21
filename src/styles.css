@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 300 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/Outfit/Outfit-VariableFont_wght.ttf") format("woff2");
+}
+
+:root {
+  /* Primary Colors */
+  --Blue500: hsl(215, 51%, 70%);
+  /* --Cyan400: hsl(178, 100%, 50%; */
+  --Cyan400: hsl(178, 100%, 50%, 0.5);
+  /* Neutral Colors */
+  --Blue950: hsl(217, 54%, 11%); /* Main background */
+  --Blue900: hsl(216, 50%, 16%); /* Card background */
+  --Blue800: hsl(215, 32%, 27%); /* Line */
+  --White: hsl(0, 0%, 100%); /* Title */
+  /* Font Family */
+  --Font: "Outfit", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: var(--Font);
+  font-size: 1.8rem;
+  background-color: var(--Blue950);
+}
+
+/* Card Container */
+.card-container {
+  width: 330px;
+  height: 546px;
+  padding:26px;
+  border-radius:16px;
+  margin:60px auto;
+  background-color: var(--Blue900);
+}
+
+/* Image Container */
+.image{
+  width: 280px;
+  height: 270px;
+  border-radius:8px;
+  overflow: hidden;
+  margin-bottom: 26px;
+  background-image: url(../assets/images/image-equilibrium.jpg);
+  background-size: cover;
+}
+
+.eye-image {
+  width: 100%;
+  height: 100%;
+  background-color: var(--Cyan400);
+  background-image: url(../assets/images/icon-view.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0;
+}
+
+.eye-image:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* Card Text */
+.card-title {
+  margin-bottom: 18px;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--White);
+}
+
+.card-title:hover {
+  color: var(--Cyan400);
+  cursor: pointer;
+}
+
+.card-description {
+  margin-bottom: 20px;
+  font-size: 1.53rem;
+  font-weight: 300;
+  color: var(--Blue500);  
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 1.53rem;
+}
+
+.card-price {
+  color: var(--Cyan400);
+}
+
+.card-time {
+  color: var(--Blue500);
+}
+
+.line {
+  border-top: 2px solid var(--Blue800);
+  margin-top: 20px;
+}
+
+/* Creator Info */
+.card-creator-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.creator-avatar {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+  background-image: url(../assets/images/image-avatar.png);
+  background-size: cover;  
+}
+
+.creator-name {
+  color: var(--Blue500);
+  font-size: 1.53rem;
+}
+
+.creator-span {
+  color: var(--White);
+  font-size: 1.53rem;
+}
+
+.creator-span:hover {
+  color: var(--Cyan400);
+  cursor: pointer;
+}
+
+/* ----------- DESKTOP ------------- */
+@media (min-width: 900px) {
+  .card-container {
+    width: 350px;
+    height: 560px;
+  }
+
+  .image{
+    width: 300px;
+    height: 290px;
+  }
+}
